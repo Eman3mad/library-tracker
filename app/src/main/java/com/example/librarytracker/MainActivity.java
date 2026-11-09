@@ -2,6 +2,7 @@ package com.example.librarytracker;
 
 import android.os.Bundle;
 import android.view.View;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -24,6 +25,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 String query = binding.etSearch.getText().toString();
+                Toast.makeText(MainActivity.this, "Searching for: "+query, Toast.LENGTH_SHORT).show();
             }
         });
 
@@ -31,6 +33,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 String query = binding.etSearch.getText().toString();
+                Toast.makeText(MainActivity.this, "Deleting: "+query, Toast.LENGTH_SHORT).show();
             }
         });
 
