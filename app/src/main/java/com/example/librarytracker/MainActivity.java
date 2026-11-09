@@ -26,7 +26,11 @@ ActivityMainBinding binding;
                  "Design Thinking"};
         ArrayAdapter<String> adapter=new ArrayAdapter<>(this, android.R.layout.simple_list_item_1,books);
         binding.bookList.setAdapter(adapter);
-
+        binding.bookList.setOnItemClickListener((parent, view, position, id) ->
+        {
+            String selectedBook = adapter.getItem(position);
+            Toast.makeText(this, "Selected: "+ selectedBook, Toast.LENGTH_SHORT).show();
+        });
 
     }
 }
