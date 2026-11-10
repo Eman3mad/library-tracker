@@ -2,7 +2,7 @@ def print_banner():
     print("==============================")
     print("WELCOME TO LIBRARY TRACKER")
     print("MANAGE YOUR BOOKS")
-    print("THIS IS EMAN")
+    print("THIS IS EMAN VERSION")
     print("==============================")
 
 
