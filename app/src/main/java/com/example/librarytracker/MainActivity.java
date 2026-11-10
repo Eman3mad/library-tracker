@@ -85,6 +85,7 @@ public class MainActivity extends AppCompatActivity {
             }
         });
         // Deleting a doubled code for Delet btn
+        // second UI tweak for rebase
 
     }
 }
