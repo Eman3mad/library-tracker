@@ -84,14 +84,7 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(MainActivity.this, "Deleting: "+query, Toast.LENGTH_SHORT).show();
             }
         });
-
-        // Delete Button
-        binding.btnDelete.setOnClickListener(v -> {
-            String query = binding.etSearch.getText().toString().trim();
-
-            Toast.makeText(this, "Deleting: " + query,
-                    Toast.LENGTH_SHORT).show();
-        });
+        // Deleting a doubled code for Delet btn
 
     }
 }
