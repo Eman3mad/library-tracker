@@ -3,6 +3,9 @@ plugins {
 }
 
 android {
+    buildFeatures {
+        viewBinding = true;
+    }
     namespace = "com.example.librarytracker"
     compileSdk = 34
 
