@@ -1,6 +1,8 @@
 def print_banner():
     print("==============================")
-    print("       LIBRARY TRACKER")
+    print("WELCOME TO LIBRARY TRACKER")
+    print("MANAGE YOUR BOOKS")
+    print("THIS IS EMAN")
     print("==============================")
 
 
