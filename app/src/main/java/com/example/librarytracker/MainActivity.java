@@ -24,7 +24,7 @@ public class MainActivity extends AppCompatActivity {
         binding.btnSearch.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String query = binding.etSearch.getText().toString();
+                String query = binding.etSearch.getText().toString().trim();
                 Toast.makeText(MainActivity.this, "Searching for: "+query, Toast.LENGTH_SHORT).show();
             }
         });
@@ -32,7 +32,7 @@ public class MainActivity extends AppCompatActivity {
         binding.btnDelete.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String query = binding.etSearch.getText().toString();
+                String query = binding.etSearch.getText().toString().trim();
                 Toast.makeText(MainActivity.this, "Deleting: "+query, Toast.LENGTH_SHORT).show();
             }
         });
