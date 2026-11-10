@@ -9,6 +9,10 @@ android {
     namespace = "com.example.librarytracker"
     compileSdk = 34
 
+    buildFeatures {
+        viewBinding=true
+    }
+
     defaultConfig {
         applicationId = "com.example.librarytracker"
         minSdk = 24
